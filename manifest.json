@@ -1,32 +1,15 @@
 {
-  "short_name": "Anwesh's Portfolio",
-  "name": "Anwesh Dahal's Portfolio",
+  "short_name": "Anwesh Dahal",
+  "name": "Anwesh Dahal, web developer",
   "start_url": "/index.html",
+  "display": "browser",
+  "background_color": "#EDEFE8",
+  "theme_color": "#EDEFE8",
   "icons": [
     {
-      "src": "/src/logo_16.png",
-      "sizes": "16x16",
-      "type": "image/png"
-    },
-    {
-      "src": "/src/logo_128.png",
-      "sizes": "128x128",
-      "type": "image/png"
-    },
-    {
-      "src": "/src/logo_192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/src/logo_255.png",
-      "sizes": "255x255",
-      "type": "image/png"
-    },
-    {
-      "src": "/src/logo_512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "/src/dodo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }
